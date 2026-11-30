@@ -69,6 +69,23 @@ Falsos Positivos de Antivirus: Los ejecutables creados con PyInstaller a veces s
 
 Proyectos dañados: Asegúrate de usar archivos .prproj válidos. Si el archivo no es un gzip válido, la herramienta mostrará un error.
 
+
+## ⬇️ Descargar
+
+**[📥 Descargar (v1.0)](https://github.com/TotirDeloper/downgrade_premiere/releases/tag/v1.0)**
+
+*   **Tamaño:** ~9 MB 
+*   **No requiere instalación** (Portable)
+
+> ⚠️ **Nota importante sobre la seguridad:**
+> Esta versión compilada (`.exe`) **no requiere tener Python instalado** para funcionar. 
+> 
+> Sin embargo, si eres una persona precavida, **se recomienda utilizar la versión NO compilada (`downgrader.py`)**, que te permite leer el código y compilarlo tú mismo para tu mayor tranquilidad.
+
+*(Para ejecutar la versión en Python, solo necesitas tener Python 3.10 o superior y ejecutar `python downgrader.py` en la consola).*
+
+
+
 ### 📄 Licencia
 Este proyecto es de código abierto y está disponible bajo la licencia MIT. Puedes usarlo, modificarlo y distribuirlo libremente.
 
