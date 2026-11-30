@@ -28,6 +28,11 @@ Premiere bloquea la apertura si detecta que el archivo fue creado en una versió
 4. Vuelve a comprimir el XML y lo guarda como un nuevo archivo `.prproj`.
 
 ---
+## Vista previa 🖥️
+![Modo Escritorio](Preview.png)
+
+
+---
 
 ## 🚀 Requisitos (Ejecutar desde el código fuente)
 
