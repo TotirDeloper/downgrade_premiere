@@ -43,20 +43,18 @@ Si deseas ejecutar la aplicación desde el código fuente, necesitas:
    python downgrader.py
 
 
-
-
-
 ### Instala PyInstaller:
 
    ```bash
-pip install pyinstaller
+   pip install pyinstaller
+   ```
 
-Ejecuta el siguiente comando en la carpeta de tu proyecto:
+### Ejecuta el siguiente comando en la carpeta de tu proyecto:
 
-   ```bash
+```bash
 pyinstaller --onefile --noconsole --name "DowngraderPremiere" downgrader_es.py
 (Opcional: Si tienes un icono, agrega --icon="tu_icono.ico" al comando).
-
+```
 Busca tu ejecutable en la carpeta dist/. El archivo DowngraderPremiere.exe es totalmente portable y funciona en cualquier PC con Windows.
 
 ### ⚠️ Advertencias y Limitaciones
